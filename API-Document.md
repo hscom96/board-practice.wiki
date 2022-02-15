@@ -35,3 +35,49 @@
 - header
    -  memberId
 
+# 댓글관련
+## 댓글 리스트 조회 (GET)
+- article/{articleId}/comment?page={num}&size={num}
+## 댓글(+대댓글) 등록 (POST)
+- article/{articleId}/comment?parentCommentId={parentCommentId}
+- header
+   -  memberId
+- request body
+```java
+{
+"content" : {String}
+}
+```
+## 댓글 수정 (PUT)
+- article/{articleId}/comment/{commentId}
+- header
+   -  memberId
+- request body
+```java
+{
+"content" : {String}
+}
+```
+## 댓글 삭제 (DELETE)
+- article/{articleId}/comment/{commentId}
+- header
+   -  memberId
+
+# 반응하기 기능
+## 반응하기 추가 (좋아요, 화나요..)
+- article/{articleId}/reaction?type={type}
+
+# 회원가입
+- /register
+- request body
+```java
+{
+"name":{String},
+"userId":{String},
+"password":{String}
+}
+```
+# 로그인
+- /login
+
+# 알림 기능 
