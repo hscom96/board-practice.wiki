@@ -1,4 +1,4 @@
-# 게시글 관련
+# 1) 게시글 관련
 ## 게시글 상세 조회 (GET)
   -  /article/{articleId}
 
@@ -35,7 +35,7 @@
 - header
    -  memberId
 
-# 댓글관련
+# 2) 댓글관련
 ## 댓글 리스트 조회 (GET)
 - article/{articleId}/comment?page={num}&size={num}
 ## 댓글(+대댓글) 등록 (POST)
@@ -63,11 +63,11 @@
 - header
    -  memberId
 
-# 반응하기 기능
+# 3) 반응하기 기능
 ## 반응하기 추가 (좋아요, 화나요..)
 - article/{articleId}/reaction?type={type}
 
-# 회원가입
+# 4) 회원가입
 - /register
 - request body
 ```java
@@ -77,7 +77,7 @@
 "password":{String}
 }
 ```
-# 로그인
+# 5) 로그인
 - /login
 
-# 알림 기능 
+# 6) 알림 기능 
