@@ -1,11 +1,11 @@
 # 1) 게시글 관련
-## (GET) 게시글 상세 조회 
+## [GET] 게시글 상세 조회 
   -  /article/{articleId}
 
-## (GET) 게시글 리스트 조회  
+## [GET] 게시글 리스트 조회  
   -  /article?page={num}&size={num}
 
-## (POST) 게시글 등록 
+## [POST] 게시글 등록 
   - /article
   - header
     -  memberId
@@ -18,7 +18,7 @@
 ```
 
 
-## (PUT) 게시글 수정 
+## [PUT] 게시글 수정 
 - /article/{articeId}
 - header
    -  memberId
@@ -30,15 +30,15 @@
 }
 ```
 
-## (DELETE) 게시글 삭제 
+## [DELETE] 게시글 삭제 
 - /article/{articeId}
 - header
    -  memberId
 
 # 2) 댓글관련
-## (GET) 댓글 리스트 조회 
+## [GET] 댓글 리스트 조회 
 - article/{articleId}/comment?page={num}&size={num}
-## (POST) 댓글(+대댓글) 등록 
+## [POST] 댓글(+대댓글) 등록 
 - article/{articleId}/comment?parentCommentId={parentCommentId}
 - header
    -  memberId
@@ -48,7 +48,7 @@
 "content" : {String}
 }
 ```
-## (PUT) 댓글 수정 
+## [PUT] 댓글 수정 
 - article/{articleId}/comment/{commentId}
 - header
    -  memberId
@@ -58,7 +58,7 @@
 "content" : {String}
 }
 ```
-## (DELETE) 댓글 삭제 
+## [DELETE] 댓글 삭제 
 - article/{articleId}/comment/{commentId}
 - header
    -  memberId
