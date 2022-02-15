@@ -1,3 +1,4 @@
+# 게시글 관련
 ## 게시글 상세 조회 (GET)
   -  /article/{articleId}
 
@@ -33,3 +34,4 @@
 - /article/{articeId}
 - header
    -  memberId
+
