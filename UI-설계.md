@@ -1,5 +1,11 @@
 링크 : https://www.figma.com/file/TZtqigv6gvBdwkv1kJBOWB/11%EB%B2%88%EA%B0%80-%EA%B2%8C%EC%8B%9C%ED%8C%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1
 
+`Command` + `+` : 화면 확대
+
+`Command` + `-` : 화면 축소
+
+`space bar` + `마우스 드래그` : 화면 움직이기 
+
 ## 로그인
 ![image](https://user-images.githubusercontent.com/55642464/154120638-2c111d34-1775-4819-9cc6-9fbbeeac701b.png)
 
