@@ -72,7 +72,7 @@
 ### path
 - /article 
 
-### head
+### header
 - userId
 
 ### request body
@@ -115,7 +115,7 @@
 ### path
 - /article/{articeId}
 
-### head
+### header
 -  userId
  
 ### request body
@@ -157,7 +157,7 @@
 ### path
 - /article/{articeId}
 
-### head
+### header
  -  userId
    
 ### response body
