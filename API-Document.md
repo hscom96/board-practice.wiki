@@ -1,7 +1,7 @@
 # 1) 게시글 관련
 ## [GET] 게시글 상세 조회 
   -  /article/{articleId}
-  - response body
+### response body
 ```json
 {
   "message": "success",
