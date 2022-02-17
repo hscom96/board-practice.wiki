@@ -68,8 +68,8 @@
   - request body
 ```json
 {
-"title" : {String},
-"content" : {String}
+"title" : "String",
+"content" : "String"
 }
 ```
 - response body
@@ -106,8 +106,8 @@
 - request body
 ```json
 {
-"title" : {String},
-"content" : {String}
+"title" : "String",
+"content" : "String"
 }
 ```
 - response body
@@ -186,7 +186,7 @@
 - request body
 ```json
 {
-"content" : {String}
+"content" : "String"
 }
 ```
 - response body
@@ -218,7 +218,7 @@
 - request body
 ```json
 {
-"content" : {String}
+"content" : "String"
 }
 ```
 - response body
@@ -281,9 +281,9 @@
 - request body
 ```json
 {
-    "name":{String},
-    "userId":{String},
-    "password":{String}
+    "name":"String",
+    "userId":"String",
+    "password":"String"
 }
 ```
 
