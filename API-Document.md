@@ -2,7 +2,7 @@
 ## [GET] 게시글 상세 조회 
   -  /article/{articleId}
   - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
