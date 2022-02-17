@@ -30,7 +30,7 @@
 ## [GET] 게시글 리스트 조회  
   -  /article?page={num}&size={num}
   - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -66,14 +66,14 @@
   - header
     -  userId
   - request body
-```java
+```json
 {
 "title" : {String},
 "content" : {String}
 }
 ```
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -104,14 +104,14 @@
 - header
    -  userId
 - request body
-```java
+```json
 {
 "title" : {String},
 "content" : {String}
 }
 ```
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -141,7 +141,7 @@
 - header
    -  userId
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0
@@ -153,7 +153,7 @@
 ## [GET] 댓글 리스트 조회 
 - article/{articleId}/comment?page={num}&size={num}
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -184,13 +184,13 @@
 - header
    -  userId
 - request body
-```java
+```json
 {
 "content" : {String}
 }
 ```
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -216,13 +216,13 @@
 - header
    -  userId
 - request body
-```java
+```json
 {
 "content" : {String}
 }
 ```
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -247,7 +247,7 @@
 - header
    -  userId
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0
@@ -261,7 +261,7 @@
 - header
    -  userId
 - response body
-```java
+```json
 {
   "message": "success",
   "code": 0,
@@ -279,7 +279,7 @@
 # 4) 회원가입
 - /register
 - request body
-```java
+```json
 {
     "name":{String},
     "userId":{String},
