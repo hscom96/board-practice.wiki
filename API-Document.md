@@ -1,9 +1,55 @@
 # 1) 게시글 관련
 ## [GET] 게시글 상세 조회 
   -  /article/{articleId}
+  - response body
+```java
+{
+"message" : "success"
+"code" : 0
+"value" : {
+ "article_id" : "integer",
+ "label" : "String",
+ "title" : "String",
+ "content: "String",
+ "image" : "String",
+ "created_at" : "timestamp",
+ "created_by" : "String",
+ "modified_at" : "timestamp",
+ "modified_by" : "String", 
+ "view_count" : "integer",
+ "like_cnt" : "inetger",
+ "sad_cnt" : "inetger",
+ "upset_cnt" : "inetger",
+ "comment_cnt" : "integer"
+}
+}
+```
 
 ## [GET] 게시글 리스트 조회  
   -  /article?page={num}&size={num}
+  - response body
+```java
+{
+"message" : "success"
+"code" : 0
+"value" : [{
+ "article_id" : "integer",
+ "label" : "String",
+ "title" : "String",
+ "content: "String",
+ "image" : "String",
+ "created_at" : "timestamp",
+ "created_by" : "String",
+ "modified_at" : "timestamp",
+ "modified_by" : "String", 
+ "view_count" : "integer",
+ "like_cnt" : "inetger",
+ "sad_cnt" : "inetger",
+ "upset_cnt" : "inetger",
+ "comment_cnt" : "integer"
+}]
+}
+```
 
 ## [POST] 게시글 등록 
   - /article
