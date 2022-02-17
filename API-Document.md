@@ -4,8 +4,8 @@
   - response body
 ```java
 {
-"message" : "success"
-"code" : 0
+"message" : "success",
+"code" : 0,
 "value" : {
  "article_id" : "integer",
  "label" : "String",
@@ -30,9 +30,12 @@
   - response body
 ```java
 {
-"message" : "success"
-"code" : 0
-"value" : [{
+"message" : "success",
+"code" : 0,
+"value" : {
+  "current_page":
+  "total_page": 
+  "content": [{
  "article_id" : "integer",
  "label" : "String",
  "title" : "String",
@@ -49,6 +52,7 @@
  "comment_cnt" : "integer"
 }]
 }
+}
 ```
 
 ## [POST] 게시글 등록 
@@ -62,6 +66,29 @@
 "content" : {String}
 }
 ```
+- response body
+```java
+{
+"message" : "success",
+"code" : 0, 
+"value" : {
+ "article_id" : "integer",
+ "label" : "String",
+ "title" : "String",
+ "content: "String",
+ "image" : "String",
+ "created_at" : "timestamp",
+ "created_by" : "String",
+ "modified_at" : "timestamp",
+ "modified_by" : "String", 
+ "view_count" : "integer",
+ "like_cnt" : "inetger",
+ "sad_cnt" : "inetger",
+ "upset_cnt" : "inetger",
+ "comment_cnt" : "integer"
+}
+}
+```
 
 
 ## [PUT] 게시글 수정 
@@ -73,6 +100,29 @@
 {
 "title" : {String},
 "content" : {String}
+}
+```
+  - response body
+```java
+{
+"message" : "success",
+"code" : 0, 
+"value" : {
+ "article_id" : "integer",
+ "label" : "String",
+ "title" : "String",
+ "content: "String",
+ "image" : "String",
+ "created_at" : "timestamp",
+ "created_by" : "String",
+ "modified_at" : "timestamp",
+ "modified_by" : "String", 
+ "view_count" : "integer",
+ "like_cnt" : "inetger",
+ "sad_cnt" : "inetger",
+ "upset_cnt" : "inetger",
+ "comment_cnt" : "integer"
+}
 }
 ```
 
