@@ -4,24 +4,24 @@
   - response body
 ```java
 {
-"message" : "success",
-"code" : 0,
-"value" : {
- "article_id" : "integer",
- "label" : "String",
- "title" : "String",
- "content: "String",
- "image" : "String",
- "created_at" : "timestamp",
- "created_by" : "String",
- "modified_at" : "timestamp",
- "modified_by" : "String", 
- "view_count" : "integer",
- "like_cnt" : "inetger",
- "sad_cnt" : "inetger",
- "upset_cnt" : "inetger",
- "comment_cnt" : "integer"
-}
+  "message": "success",
+  "code": 0,
+  "value": {
+    "article_id": "integer",
+    "label": "String",
+    "title": "String",
+    "content": "String",
+    "image": "String",
+    "created_at": "timestamp",
+    "created_by": "String",
+    "modified_at": "timestamp",
+    "modified_by": "String",
+    "view_count": "integer",
+    "like_cnt": "inetger",
+    "sad_cnt": "inetger",
+    "upset_cnt": "inetger",
+    "comment_cnt": "integer"
+  }
 }
 ```
 
@@ -30,28 +30,30 @@
   - response body
 ```java
 {
-"message" : "success",
-"code" : 0,
-"value" : {
-  "current_page":
-  "total_page": 
-  "content": [{
- "article_id" : "integer",
- "label" : "String",
- "title" : "String",
- "content: "String",
- "image" : "String",
- "created_at" : "timestamp",
- "created_by" : "String",
- "modified_at" : "timestamp",
- "modified_by" : "String", 
- "view_count" : "integer",
- "like_cnt" : "inetger",
- "sad_cnt" : "inetger",
- "upset_cnt" : "inetger",
- "comment_cnt" : "integer"
-}]
-}
+  "message": "success",
+  "code": 0,
+  "value": {
+    "current_page": "integer",
+    "total_page": "integer",
+    "content": [
+      {
+        "article_id": "integer",
+        "label": "String",
+        "title": "String",
+        "content": "String",
+        "image": "String",
+        "created_at": "timestamp",
+        "created_by": "String",
+        "modified_at": "timestamp",
+        "modified_by": "String",
+        "view_count": "integer",
+        "like_cnt": "inetger",
+        "sad_cnt": "inetger",
+        "upset_cnt": "inetger",
+        "comment_cnt": "integer"
+      }
+    ]
+  }
 }
 ```
 
@@ -69,24 +71,24 @@
 - response body
 ```java
 {
-"message" : "success",
-"code" : 0, 
-"value" : {
- "article_id" : "integer",
- "label" : "String",
- "title" : "String",
- "content: "String",
- "image" : "String",
- "created_at" : "timestamp",
- "created_by" : "String",
- "modified_at" : "timestamp",
- "modified_by" : "String", 
- "view_count" : "integer",
- "like_cnt" : "inetger",
- "sad_cnt" : "inetger",
- "upset_cnt" : "inetger",
- "comment_cnt" : "integer"
-}
+  "message": "success",
+  "code": 0,
+  "value": {
+    "article_id": "integer",
+    "label": "String",
+    "title": "String",
+    "content": "String",
+    "image": "String",
+    "created_at": "timestamp",
+    "created_by": "String",
+    "modified_at": "timestamp",
+    "modified_by": "String",
+    "view_count": "integer",
+    "like_cnt": "inetger",
+    "sad_cnt": "inetger",
+    "upset_cnt": "inetger",
+    "comment_cnt": "integer"
+  }
 }
 ```
 
@@ -105,24 +107,24 @@
   - response body
 ```java
 {
-"message" : "success",
-"code" : 0, 
-"value" : {
- "article_id" : "integer",
- "label" : "String",
- "title" : "String",
- "content: "String",
- "image" : "String",
- "created_at" : "timestamp",
- "created_by" : "String",
- "modified_at" : "timestamp",
- "modified_by" : "String", 
- "view_count" : "integer",
- "like_cnt" : "inetger",
- "sad_cnt" : "inetger",
- "upset_cnt" : "inetger",
- "comment_cnt" : "integer"
-}
+  "message": "success",
+  "code": 0,
+  "value": {
+    "article_id": "integer",
+    "label": "String",
+    "title": "String",
+    "content": "String",
+    "image": "String",
+    "created_at": "timestamp",
+    "created_by": "String",
+    "modified_at": "timestamp",
+    "modified_by": "String",
+    "view_count": "integer",
+    "like_cnt": "inetger",
+    "sad_cnt": "inetger",
+    "upset_cnt": "inetger",
+    "comment_cnt": "integer"
+  }
 }
 ```
 
@@ -130,6 +132,7 @@
 - /article/{articeId}
 - header
    -  memberId
+
 
 # 2) 댓글관련
 ## [GET] 댓글 리스트 조회 
