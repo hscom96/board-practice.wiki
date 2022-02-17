@@ -1,6 +1,9 @@
 # 1) 게시글 관련
 ## [GET] 게시글 상세 조회 
-  -  /article/{articleId}
+
+### path
+/article/{articleId}
+
 ### response body
 ```json
 {
@@ -28,8 +31,11 @@
 ```
 
 ## [GET] 게시글 리스트 조회  
-  -  /article?page={num}&size={num}
-  - response body
+
+### path
+- /article?page={num}&size={num}
+
+### response body
 ```json
 {
   "message": "success",
@@ -62,17 +68,22 @@
 ```
 
 ## [POST] 게시글 등록 
-  - /article
-  - header
-    -  userId
-  - request body
+
+### path
+- /article 
+
+### head
+- userId
+
+### request body
 ```json
 {
 "title" : "String",
 "content" : "String"
 }
 ```
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -100,17 +111,22 @@
 
 
 ## [PUT] 게시글 수정 
+
+### path
 - /article/{articeId}
-- header
-   -  userId
-- request body
+
+### head
+-  userId
+ 
+### request body
 ```json
 {
 "title" : "String",
 "content" : "String"
 }
 ```
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -137,10 +153,14 @@
 ```
 
 ## [DELETE] 게시글 삭제 
+
+### path
 - /article/{articeId}
-- header
-   -  userId
-- response body
+
+### head
+ -  userId
+   
+### response body
 ```json
 {
   "message": "success",
@@ -151,8 +171,11 @@
 
 # 2) 댓글관련
 ## [GET] 댓글 리스트 조회 
+
+### path
 - article/{articleId}/comment?page={num}&size={num}
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -180,16 +203,21 @@
 
 
 ## [POST] 댓글(+대댓글) 등록 
+### path
 - article/{articleId}/comment?parentId={parentId}
-- header
-   -  userId
-- request body
+
+### header
+-  userId
+   
+ 
+### request body
 ```json
 {
 "content" : "String"
 }
 ```
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -212,16 +240,20 @@
 
 
 ## [PUT] 댓글 수정 
+### path
 - article/{articleId}/comment/{commentId}
-- header
-   -  userId
-- request body
+
+### header
+-  userId
+
+### request body
 ```json
 {
 "content" : "String"
 }
 ```
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -243,10 +275,13 @@
 
 
 ## [DELETE] 댓글 삭제 
+### path
 - article/{articleId}/comment/{commentId}
-- header
+
+### header
    -  userId
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -256,11 +291,16 @@
    
 
 # 3) 반응하기 기능
+
 ## 반응하기 추가 (좋아요, 화나요..)
+
+### path
 - article/{articleId}/reaction?type={type}
-- header
+
+### header
    -  userId
-- response body
+
+### response body
 ```json
 {
   "message": "success",
@@ -277,8 +317,11 @@
 
 
 # 4) 회원가입
+
+### path
 - /register
-- request body
+
+### request body
 ```json
 {
     "name":"String",
@@ -288,6 +331,7 @@
 ```
 
 # 5) 로그인
+### path
 - /login
 
 # 6) 알림 기능 
