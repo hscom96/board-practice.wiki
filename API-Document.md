@@ -325,7 +325,7 @@
 # 4) [POST] 회원가입
 
 ### path
-- /register
+- /member/register
 
 ### request body
 ```json
@@ -350,7 +350,7 @@
 
 # 5) [POST] 로그인
 ### path
-- /login
+- /member/login
 ### request body
 ```json
 {
