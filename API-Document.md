@@ -25,7 +25,10 @@
     "like_cnt": "inetger",
     "sad_cnt": "inetger",
     "upset_cnt": "inetger",
-    "comment_cnt": "integer"
+    "comment_cnt": "integer",
+    "is_like" : "boolean",
+    "is_sad" : "boolean",
+    "is_upset" : "boolean"
   }
 }
 ```
@@ -60,7 +63,10 @@
         "like_cnt": "inetger",
         "sad_cnt": "inetger",
         "upset_cnt": "inetger",
-        "comment_cnt": "integer"
+        "comment_cnt": "integer",
+        "is_like" : "boolean",
+        "is_sad" : "boolean",
+        "is_upset" : "boolean"
       }
     ]
   }
@@ -104,7 +110,7 @@
     "like_cnt": "inetger",
     "sad_cnt": "inetger",
     "upset_cnt": "inetger",
-    "comment_cnt": "integer"
+    "comment_cnt": "integer
   }
 }
 ```
@@ -292,7 +298,7 @@
 
 # 3) 반응하기 기능
 
-## 반응하기 추가 (좋아요, 화나요..)
+## [POST] 반응하기 추가 (좋아요, 화나요..)
 
 ### path
 - article/{articleId}/reaction?type={type}
@@ -316,7 +322,7 @@
 ```
 
 
-# 4) 회원가입
+# 4) [POST] 회원가입
 
 ### path
 - /register
@@ -325,13 +331,42 @@
 ```json
 {
     "name":"String",
-    "userId":"String",
+    "user_name":"String",
     "password":"String"
 }
 ```
+### response body
+```json
+{
+    "message": "success",
+    "code": 0,
+    "value": {
+        "user_id": "integer",
+        "name" : "String",
+        "user_name" : "String"
+    }
+}
+```
 
-# 5) 로그인
+# 5) [POST] 로그인
 ### path
 - /login
-
-# 6) 알림 기능 
+### request body
+```json
+{
+    "user_name":"String",
+    "password":"String"
+}
+```
+### response body
+```json
+{
+    "message": "success",
+    "code": 0,
+    "value": {
+        "user_id": "integer",
+        "name" : "String",
+        "user_name" : "String"
+    }
+}
+```
