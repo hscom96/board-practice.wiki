@@ -110,7 +110,7 @@
     "like_cnt": "inetger",
     "sad_cnt": "inetger",
     "upset_cnt": "inetger",
-    "comment_cnt": "integer
+    "comment_cnt": "integer"
   }
 }
 ```
