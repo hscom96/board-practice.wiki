@@ -301,7 +301,7 @@
 ## [POST] 반응하기 추가 (좋아요, 화나요..)
 
 ### path
-- article/{articleId}/reaction?type={type}
+- /reaction/article/{articleId}?type={type}
 
 ### header
    -  userId
