@@ -321,6 +321,21 @@
 }
 ```
 
+## [DELETE] 반응하기 취소(좋아요, 화나요..)
+
+### path
+- /reaction/article/{articleId}?type={type}
+
+### header
+   -  userId
+
+### response body
+```json
+{
+  "message": "success",
+  "code": 0
+}
+```
 
 # 4) [POST] 회원가입
 
