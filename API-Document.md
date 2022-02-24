@@ -348,6 +348,27 @@
 - sad : 슬퍼요
 - like : 좋아요
 
+## [GET] 반응하기 여부 확인
+### path
+- /reaction/article/{articleId}/isReact
+
+### header
+   -  userId
+
+### response body
+```json
+{
+    "data": {
+        "sad": "boolean",
+        "liked": "boolean",
+        "upset": "boolean"
+    },
+    "code": 200,
+    "message": "success"
+}
+```
+
+
 # 4) [POST] 회원가입
 
 ### path
