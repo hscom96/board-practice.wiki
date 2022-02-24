@@ -210,7 +210,7 @@
 
 ## [POST] 댓글(+대댓글) 등록 
 ### path
-- article/{articleId}/comment?parentId={parentId}
+- article/{articleId}/comment
 
 ### header
 -  userId
@@ -220,6 +220,7 @@
 ```json
 {
 "content" : "String"
+"parentId" : "Integer"
 }
 ```
 
